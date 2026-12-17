@@ -16,4 +16,7 @@ Add Code Here
 
 ## Output
 
+<img width="695" height="276" alt="image" src="https://github.com/user-attachments/assets/0e0ed75f-e35c-4164-aa94-904bf10e27bc" />
+
 ## Result
+thus the Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts has been executed successfully
