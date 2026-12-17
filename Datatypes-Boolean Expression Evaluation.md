@@ -18,4 +18,9 @@ To write a Python program that evaluates and prints the results of boolean and a
 Add Code here
 
 ## Output
+
+<img width="842" height="267" alt="image" src="https://github.com/user-attachments/assets/fbe65cbc-8415-47b0-852d-fcd720aa0653" />
+
 ## Result
+
+thus the Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False are executed successfully
