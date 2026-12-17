@@ -12,7 +12,7 @@ To write a Python program to read a string from the user and then print it.
 men_stepped_on_the_moon = input("Enter a string: ") print(men_stepped_on_the_moon)
 ## Output
 
-![Uploading image.png…]()
+<img width="513" height="260" alt="image" src="https://github.com/user-attachments/assets/5f969a10-40a1-48de-8383-b391ae9eae03" />
 
 ## Result
 thus the Python program to read a string from the user and then print it has been executed successfully
